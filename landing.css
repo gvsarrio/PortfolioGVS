@@ -4,4 +4,38 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+
+    font-size: 2rem;
+    color: white;
+}
+
+.bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    :nth-child(3) {
+        display: flex;
+        flex-grow: 1;
+        align-items: center;
+        justify-content: center;
+        padding-left: 1rem;
+    }
+    :nth-child(2) {
+        display: flex;
+        flex-grow: 6;
+
+        p{
+            justify-content: end;
+            padding-right: 1rem;
+        }
+    }
+    :nth-child(1) {
+        display: flex;
+        flex-grow: 1;
+    }
 }
